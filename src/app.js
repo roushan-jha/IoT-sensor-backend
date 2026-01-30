@@ -10,6 +10,8 @@ dotenv.config();
 // DB connection
 connectDB();
 
+import "./mqtt/mqttSubscriber.js";
+
 const app = express();
 
 app.use(cors());
